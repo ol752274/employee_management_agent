@@ -1,0 +1,28 @@
+IT Support Guidelines
+
+1. Helpdesk Contact
+
+Employees can raise IT tickets via the IT support portal or email it-support@company.com
+.
+
+2. Hardware Issues
+
+Report hardware failures such as:
+
+Laptop not powering on
+
+Screen damage
+
+Keyboard malfunction
+
+3. Software Installation
+
+Only approved software may be installed. Contact IT for installation requests.
+
+4. Network Access
+
+Use company VPN when working remotely.
+
+5. Data Security
+
+Do not share passwords or download unauthorized software.

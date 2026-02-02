@@ -1,0 +1,25 @@
+Laptop Troubleshooting Guide
+
+Laptop Not Turning On
+
+Check power adapter connection
+
+Hold power button for 10 seconds to reset
+
+Slow Performance
+
+Restart laptop
+
+Close unused applications
+
+Contact IT if issue persists
+
+Internet Not Working
+
+Restart Wi-Fi router
+
+Reconnect to network
+
+Use Ethernet cable if available
+
+If the issue continues, raise a ticket with IT Support.
